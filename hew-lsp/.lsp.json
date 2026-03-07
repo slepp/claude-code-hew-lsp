@@ -1,0 +1,13 @@
+{
+    "hew": {
+        "command": "hew-lsp",
+        "args": [],
+        "extensionToLanguage": {
+            ".hew": "hew"
+        },
+        "transport": "stdio",
+        "initializationOptions": {},
+        "settings": {},
+        "maxRestarts": 3
+    }
+}

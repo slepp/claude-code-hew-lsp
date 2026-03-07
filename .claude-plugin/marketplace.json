@@ -1,0 +1,39 @@
+{
+    "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+    "name": "claude-code-hew-lsp",
+    "version": "1.0.0",
+    "description": "Claude Code marketplace providing the Hew language server.",
+    "owner": {
+        "name": "slepp"
+    },
+    "plugins": [
+        {
+            "name": "hew-lsp",
+            "version": "0.1.0",
+            "source": "./hew-lsp",
+            "description": "Hew language server integration",
+            "category": "development",
+            "tags": [
+                "hew",
+                "lsp",
+                "language-server"
+            ],
+            "author": {
+                "name": "hew-lang"
+            },
+            "lspServers": {
+                "hew": {
+                    "command": "hew-lsp",
+                    "args": [],
+                    "transport": "stdio",
+                    "extensionToLanguage": {
+                        ".hew": "hew"
+                    },
+                    "initializationOptions": {},
+                    "settings": {},
+                    "maxRestarts": 3
+                }
+            }
+        }
+    ]
+}

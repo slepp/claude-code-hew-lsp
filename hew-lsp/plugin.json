@@ -1,0 +1,15 @@
+{
+    "name": "hew-lsp",
+    "version": "0.1.0",
+    "description": "Hew language server for Claude Code",
+    "author": {
+        "name": "hew-lang"
+    },
+    "repository": "https://github.com/hew-lang/hew",
+    "license": "MIT",
+    "keywords": [
+        "hew",
+        "lsp",
+        "language-server"
+    ]
+}
