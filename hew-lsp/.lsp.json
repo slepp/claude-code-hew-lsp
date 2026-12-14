@@ -1,7 +1,7 @@
 {
     "hew": {
-        "command": "hew-lsp",
-        "args": [],
+        "command": "hew",
+        "args": ["lsp"],
         "extensionToLanguage": {
             ".hew": "hew"
         },

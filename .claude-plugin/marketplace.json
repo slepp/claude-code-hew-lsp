@@ -9,7 +9,7 @@
     "plugins": [
         {
             "name": "hew-lsp",
-            "version": "0.1.0",
+            "version": "0.1.1",
             "source": "./hew-lsp",
             "description": "Hew language server integration",
             "category": "development",
@@ -23,8 +23,8 @@
             },
             "lspServers": {
                 "hew": {
-                    "command": "hew-lsp",
-                    "args": [],
+                    "command": "hew",
+                    "args": ["lsp"],
                     "transport": "stdio",
                     "extensionToLanguage": {
                         ".hew": "hew"

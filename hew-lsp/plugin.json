@@ -1,6 +1,6 @@
 {
     "name": "hew-lsp",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Hew language server for Claude Code",
     "author": {
         "name": "hew-lang"
